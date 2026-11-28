@@ -1,0 +1,8 @@
+{
+    "cria_usuario":{
+        "nome": "Automação Cypress",
+                "email": "joao@teste.com",
+                "password": "teste",
+                "administrador": "true"
+        }
+}
